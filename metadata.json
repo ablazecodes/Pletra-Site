@@ -1,0 +1,8 @@
+{
+  "name": "PletraTech",
+  "description": "Certified Salesforce implementation partner for Sales, Service, Revenue Cloud CPQ, Data 360, and Agentforce AI across USA, Belgium, and India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
