@@ -1,6 +1,6 @@
-# PletraTech Marketing Website
+# PletraTech Website
 
-Enterprise marketing website for **PletraTech** (`pletratech.com`), a certified Salesforce implementation partner founded in 2018 with delivery teams in the USA, Belgium, and India.
+Enterprise website for **PletraTech** (`pletratech.com`).
 
 ---
 
